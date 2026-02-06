@@ -364,3 +364,5 @@ output "blob_private_endpoint_nic" {
 6. When using private endpoints, consider setting `public_network_access_enabled` to `false` and configuring appropriate network rules
 7. Private endpoints require the subnet to have private endpoint network policies disabled
 8. Each subresource type (blob, file, etc.) requires its own private endpoint 
+
+#  changed the url
